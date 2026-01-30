@@ -1,0 +1,5 @@
+{
+  "name": "BankStmtAI",
+  "description": "A high-precision bank statement extractor that converts PDF statements into Excel-ready data using Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
